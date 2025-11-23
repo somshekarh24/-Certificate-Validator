@@ -1,0 +1,18 @@
+Certificate Validation Test Document
+========================================
+
+This is a sample document for testing the certificate validation system.
+
+Document Information:
+- Created: 2025
+- Purpose: Testing signature verification
+- Content: Sample text for validation
+
+This document demonstrates how digital signatures work. When this file
+is signed with a private key, anyone with the corresponding public key
+can verify that:
+1. The file has not been tampered with
+2. The file was signed by the holder of the private key
+3. The signature is authentic
+
+End of test document.
